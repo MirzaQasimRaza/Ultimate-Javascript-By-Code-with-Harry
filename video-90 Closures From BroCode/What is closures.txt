@@ -1,0 +1,22 @@
+Closures in JavaScript are a feature where an inner (or child) function has access to the variables of its outer (or parent) function,
+even after the outer function has finished executing. 
+Closures are mainly used to keep variables private, protecting them from being accessed or modified from outside the function."
+
+
+Closures remember variables by reference, not by value.
+That means if the variable's value changes at any point before (or even after)
+the inner function is called, the closure will always use the most recent value.
+
+
+function outer(){
+    let count = 0;
+    return function inner(){
+        count++;
+        console.log(count);
+    }
+}
+
+const count = outer();
+count();
+count();
+count();

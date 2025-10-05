@@ -1,0 +1,14 @@
+An IIFE in JavaScript is a technique used to immediately invoke a function as soon as it's defined.
+It can also be used with async/await, allowing us to run asynchronous code without needing to call a named function. 
+Additionally, IIFE helps contain variables within its own block scope, preventing them from leaking into the global scope."
+
+
+
+
+
+(function () {
+  let secret = "I am private";
+  console.log("IIFE executed!");
+})();
+
+console.log(typeof secret); // undefined (not accessible globally)

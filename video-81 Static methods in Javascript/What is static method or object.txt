@@ -1,0 +1,5 @@
+Definition: A static method or property belongs to the class itself, not to its instances.
+
+Access: Call it using the class name (Animal.method()), not an instance (instance.method() ❌).
+
+Use case: For helper functions, utilities, or class-wide data that don’t depend on a specific object.

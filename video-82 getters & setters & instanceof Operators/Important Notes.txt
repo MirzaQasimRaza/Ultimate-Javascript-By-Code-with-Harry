@@ -1,0 +1,5 @@
+----- Open this when you are revisiting your code -----
+
+1. You can use the same way as you learnt in Java for this operator in JavaScript.
+2. this._ means to tell the programmers to access this particular attribute using getters and setters.
+3. To make a attribute truly private, use # like this (e.g #name) and inside constructor like this ( this.name = #name).

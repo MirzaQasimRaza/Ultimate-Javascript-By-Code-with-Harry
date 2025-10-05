@@ -1,0 +1,4 @@
+localStorage JavaScript ka ek feature/API hai 
+jiski madad se hum kisi bhi data ko browser mein store kar sakte hain. 
+Yeh data tab tak save rehta hai jab tak use manually delete na kiya jaye
+ — chaahe browser refresh ho, URL copy-paste kiya jaye, ya page dobara open kiya jaye.

@@ -1,0 +1,5 @@
+"Hoisting in JavaScript means that variable and function declarations are moved to the top of their scope before the code runs. 
+So, I can call a function before it's defined if it's a function declaration. 
+But for variables declared with let or const, and function expressions,
+ hoisting doesn’t work the same—they're not accessible before declaration."
+

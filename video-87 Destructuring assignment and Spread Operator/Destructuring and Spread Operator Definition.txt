@@ -1,0 +1,5 @@
+Destructuring: Destructuring in JavaScript is a technique to extract values from an array or object and assign them into separate variables.
+Spread Operator: The spread operator in JavaScript is used to copy or combine arrays and objects by spreading their elements or properties.
+
+
+“The spread operator (...) is used to unpack items from arrays or objects so you can copy, combine, or pass them easily.”

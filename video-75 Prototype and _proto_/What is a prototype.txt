@@ -1,0 +1,2 @@
+A prototype or __proto__ is a JavaScript property used for inheritance,
+ allowing a child object to access methods and properties of a parent object.
